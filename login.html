@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login funcionarios</title>
+</head>
+
+<body>
+    <h1>Acceso</h1>
+    <h2>Bienvenido funcionario</h2>
+
+    <p>Ingresa tu número de Identificación para recibir un código de verificación en tu celular registrado.</p>
+    <form>
+        <label for="num_id">No. Identificación:</label>
+        <input type="number" id="num_id" name="num_id" required>
+        <button id="send_code" name="send_code">Enviar código</button><br>
+
+        <p><strong>Ingresa el código</strong></p>
+        <input type="number" id="code_verf" name="code_verf" required>
+        <input type="submit" id="ingresar" name="ingresar" required>
+    </form>
+
+</body>
+</html>
